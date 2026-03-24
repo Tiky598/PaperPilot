@@ -117,7 +117,7 @@ python examples/quick_start.py
 | 组件 | 技术 |
 |------|------|
 | Agent 框架 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) |
-| LLM | GPT-4o |
+| LLM | GPT-5.4 |
 | 嵌入模型 | text-embedding-3-small |
 | 论文检索 | [arxiv.py](https://github.com/lukasschwab/arxiv.py) |
 | PDF 解析 | [pymupdf4llm](https://pymupdf.readthedocs.io/en/latest/pymupdf4llm/) |
@@ -159,7 +159,7 @@ PaperPilot/
 | 变量 | 默认值 | 说明 |
 |------|--------|------|
 | `OPENAI_API_KEY` | — | 必填 |
-| `MAIN_MODEL` | `gpt-4o` | 主推理模型 |
+| `MAIN_MODEL` | `gpt-5.4` | 主推理模型 |
 | `EMBEDDING_MODEL` | `text-embedding-3-small` | 嵌入模型 |
 | `MAX_PAPERS` | `8` | 每次检索论文数量 |
 | `CHROMA_PATH` | `./data/chroma` | 向量库存储路径 |
