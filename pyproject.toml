@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "paper-pilot"
+version = "0.1.0"
+description = "Multi-agent academic research assistant powered by OpenAI Agents SDK"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tiky598" }]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["paper_pilot*"]
